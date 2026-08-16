@@ -8,6 +8,10 @@ description: Information about the 2026 QCR World Riichi League Minor tournament
 
 # Post-Tournament Updates
 
+Riley of [Riichi Knoxville](https://riichiknox.com/) documented the QCR World Riichi League Minor 2026 through interviews, memorable moments, and footage from around the tournament. This 16-minute video recaps some major plot points and storylines during the event -- give it a watch!
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/oM0EuFKXSoI?si=P4fQW3m7k3BTEJ_Z" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 - [Tournament pictures](https://drive.google.com/drive/u/3/folders/1jLkj2DBejTzOwVDPkLpTkqvBqZkMY0Ut) taken by Riley, curated by Zach S.
 - [the result spreadsheet](https://docs.google.com/spreadsheets/d/18LDWniskf5NdVU5P6NllIAXVoQvxD_79TCj_y55aAJo/edit?usp=sharing)
 
