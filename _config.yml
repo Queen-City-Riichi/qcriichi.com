@@ -21,7 +21,7 @@ plugins:
 # Keep archived tournament URLs at the site root.
 defaults:
   - scope:
-      path: "past-tournaments"
+      path: "tournaments"
       type: "pages"
     values:
       permalink: /:basename/
