@@ -41,7 +41,7 @@ Please talk to an officer for payment options (Venmo, cash, etc.). We can be rea
 * Zach S. (Social Media Manager)
 * Brian B. (Tech Lead)
 * Spencer M. (Treasurer)
-* Barbara (Design Lead)
+* Barbara C. (Design Lead)
 
 ## T-Shirts
 

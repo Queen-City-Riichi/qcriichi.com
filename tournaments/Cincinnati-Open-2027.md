@@ -73,7 +73,7 @@ TBA
 - **Tournament Host**: Peter G.
 - **Head Judge**: Brian B.
 - **Judges**: Oliver K. (more TBA if over 64 players)
-- **Subs**: Zach S., Spencer M., Barbara
+- **Subs**: Zach S., Spencer M., Barbara C.
 - **ARA Observer**: TBA
 
 ## Rules
