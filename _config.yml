@@ -18,6 +18,14 @@ plugins:
   - jekyll-seo-tag
   - jekyll-target-blank
 
+# Keep archived tournament URLs at the site root.
+defaults:
+  - scope:
+      path: "past-tournaments"
+      type: "pages"
+    values:
+      permalink: /:basename/
+
 exclude:
   - Gemfile
   - Gemfile.lock
