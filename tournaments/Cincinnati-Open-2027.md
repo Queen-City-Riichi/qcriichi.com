@@ -4,8 +4,6 @@ layout: page
 description: Information about the Cincinnati Open 2027 tournament.
 ---
 
-![](https://res.cloudinary.com/djvg6ubiy/image/upload/v1774482330/Queen%20City%20Riichi/QCR_x_WRL_ysz3c7.png)
-
 # Cincinnati Open 2027
 
 Queen City Riichi is hosting an open tournament on May 29-30, 2027! In addition to [prizes](#prize-structure), participants will earn qualifying points toward the [ARA Invitational 2028](https://arariichi.org/ara-invitational-2028), **pending ARA approval**.
