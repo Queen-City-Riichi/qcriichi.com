@@ -21,7 +21,7 @@ We'll also host an optional [Speed Tonpuu side event](#side-event-speed-tonpuu-m
   - 75 minutes + 0 hands per hanchan (see [WRC 2025 Ruleset], Section 10.1, *Time limit*).
 - **Date**: May 29-30, 2027 (Memorial Day weekend). See the [schedule](#schedule).
 - **Location**: TBA.
-- **Capacity**: 64 players initially, expandable to 96 players. See [current registration list](#registration-list).
+- **Capacity**: 64 players. Expandable to 96 players. See [current registration list](#registration-list).
 - **Entry fee**: $65. Venmo is preferred: [@Peter-Gao](https://venmo.com/Peter-Gao) (confirmation code: 2322).
 
 ## Results and Seating Info
@@ -70,9 +70,11 @@ TBA
 
 ## Tournament Staff
 
+The list of judges and subs will be updated if we expand the registration cap.
+
 - **Tournament Host**: Peter G.
 - **Head Judge**: Brian B.
-- **Judges**: Oliver K. (more TBA if over 64 players)
+- **Judges**: Oliver K.
 - **Subs**: Zach S., Spencer M., Barbara C.
 - **ARA Observer**: TBA
 
@@ -80,19 +82,18 @@ TBA
 
 The [WRC 2025 Ruleset] applies with the following modifications:
 
-- WRC Mod 2.1: 1 red five in each suit.
-- WRC Mod 3.2: Nagashi Mangan.
-- WRC Mod 6.3: All "Optional lower penalties" as defined in the WRC ruleset.
-- Custom mod: duplicate pairs allowed in Chiitoi.
-- Custom mod: "big honba" -- 1,500 bonus points per honba instead of 300.
-- Custom mod: [Floating uma](https://riichi.wiki/Oka_and_uma#Floating_uma):
+- **WRC Mod 2.1**: 1 red five in each suit.
+- **WRC Mod 3.2**: Nagashi Mangan is enabled.
+- **WRC Mod 6.3**: we use "optional lower penalties" as defined in the WRC ruleset.
+- **No atamahane**: double-ron and triple-ron are allowed.
+- **Kansai Chiitoi**: duplicate pairs are allowed in Chiitoi.
+- **Big honba**: 1,500 bonus points per honba instead of 300.
+- **[Floating uma](https://riichi.wiki/Oka_and_uma#Floating_uma)**:
   - 0/2/4 players below 30k: 30/10/-10/-30
   - 1 player below 30k: 30/10/0/-40
   - 3 players below 30k: 40/0/-10/-30
 
 ## Prize Structure
-
-These are the minimum planned prizes. Additional prizes may become available if registration exceeds the initial cap of 64 players.
 
 ### Trophies and Medals
 
@@ -101,20 +102,18 @@ These are the minimum planned prizes. Additional prizes may become available if 
 
 ### Cash Prizes
 
-The top 4 will receive cash prizes:
+The top 4 will receive cash prizes. Cash prizes are tiered by registration count as follows:
 
-- 1st: $200
-- 2nd: $150
-- 3rd: $100
-- 4th: $50
+| Placement | <64 players | 64-95 players | >95 players |
+|------------|----------|----------|----------|
+| 1st | $100 | $200 | $300 |
+| 2nd | $75  | $150 | $225 |
+| 3rd | $50  | $100 | $150 |
+| 4th | $25  | $50  | $75  |
 
 ### Raffle Prizes
 
-Players receive raffle tickets for special hands they win, as recorded on score sheets:
-- Nagashi Mangan: 1 ticket.
-- Baiman: 1 ticket.
-- Sanbaiman: 2 tickets.
-- Yakuman: 2 tickets. (applies to each yakuman if stacked)
+Players receive 1 raffle ticket for finishing all 9 hanchan of the tournament.
 
 Four different players will be selected. Each will pick a prize from the pool, in order of selection.
 
@@ -124,6 +123,9 @@ Sample prizes (final prize pool TBA):
 - [QCR Shirt](/membership#t-shirts)
 - [Amos Colored Tenbou Set](https://res.cloudinary.com/djvg6ubiy/image/upload/t_1080%20Width%20Fit/v1774155523/Queen%20City%20Riichi/IMG20260322002159_mnvqui.jpg)
 
+### Achievement Stickers
+
+Players will receive stickers for certain achievements! Details TBA.
 
 ## Registration List
 
@@ -134,10 +136,11 @@ We'll confirm your registration upon receiving the $65 entry fee. Venmo: [@Peter
 
 ## Side Event: Speed Tonpuu Mini-Tourney
 
-**Ruleset**: [Speed Tonpuu](https://peterish.com/riichi-docs/speed-tonpuu-rules/).
+**Ruleset**: [Speed Tonpuu](https://peterish.com/riichi-docs/speed-tonpuu-rules/). Any ambiguity follows the [WRC 2025 Ruleset].
 
 - **Format**:
   - 3-tonpuu scramble, hand-shuffled.
+  - final placement determined by cumulative chip delta.
   - 35 minutes + 0 hands per tonpuu.
 - **Time**: May 29, starting at 8 PM; awards at 11 PM. See the [schedule](#schedule).
 - **Location**: Free play area.
@@ -145,14 +148,14 @@ We'll confirm your registration upon receiving the $65 entry fee. Venmo: [@Peter
   - Priority goes to interested players who confirmed their main tournament registration earlier.
 - **Entry fee**: Free for main tournament participants.
 
-### Side Event Registration List
-
-
 ### Side Event Prizes
 
 - Top 4: award certificates.
 - Top 2: [QCR Chip Sets](https://res.cloudinary.com/djvg6ubiy/image/upload/t_1080%20Width%20Fit/v1774155524/Queen%20City%20Riichi/IMG20260321175718_vhqjsy.jpg).
 
+### Side Event Registration List
+
+TBA
 
 ## Refund Policy
 
