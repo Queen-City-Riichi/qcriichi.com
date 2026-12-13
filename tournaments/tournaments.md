@@ -6,7 +6,8 @@ description: Information about the past and present tournaments at QCR.
 
 # Current/Upcoming Tournaments
 
-Tournaments in 2027 TBA!
+- [Cincinnati Open 2027](/Cincinnati-Open-2027) (5/29-5/30, 2027)
+- Mystery Tournament (9/4-9/5, 2027)
 
 # Past Tournaments
 
