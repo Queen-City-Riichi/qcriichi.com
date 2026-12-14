@@ -13,6 +13,9 @@ We'll also host an optional [Speed Tonpuu side event](#side-event-speed-tonpuu-m
 👉 **Registration opens soon** 👈
 {: style="font-size: 130%; text-align: center;"}
 
+(registration open date will be announced after ARA approval, and at least 7 days before the registration opens)
+
+
 - **Format**:
   - 9 hanchan total, hand-shuffled:
     - 7-hanchan scramble to determine the top 4.
