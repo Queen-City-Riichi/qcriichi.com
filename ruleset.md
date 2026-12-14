@@ -83,6 +83,7 @@ These are very specific changes that rarely affect gameplay.
 - When someone declares Open Riichi, the hand reveal and wait announcement happen **AFTER** the riichi discard resolves (the same timing as putting down the 1000 bet for regular riichi). This means other players don't get to see the Open Riichi hand before deciding to call the riichi discard.
 - Non-riichi players are not allowed to deal into Open Riichi *if they can avoid it*. If dealt in by mistake, the player must take back the discard and make a valid discard.
 - Open Riichi that are dealt in by a non-riichi player (who could not avoid it) is worth yakuman, and can stack with other yakuman.
+- It is possible to declare "Open Double Riichi" if one is eligible to declare both Open Riichi and Double Riichi. "Open Double Riichi" is worth 3 han.
 
 
 ## Comparison with the [WRC 2025 Ruleset]
