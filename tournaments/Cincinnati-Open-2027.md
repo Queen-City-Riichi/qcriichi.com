@@ -28,10 +28,12 @@ We'll also host an optional [Speed Tonpuu side event](#side-event-speed-tonpuu-m
 - **Capacity**: 64 players. Expandable to 96 players. See [current registration list](#registration-list).
 - **Entry fee**: $65. Venmo is preferred: [@Peter-Gao](https://venmo.com/Peter-Gao) (confirmation code: 2322).
 
+
 ## Results and Seating Info
 
 - Table and seat assignments will be finalized before the tournament starts.
 - Results will be available here after the tournament starts.
+
 
 ## Schedule
 
@@ -68,20 +70,6 @@ We'll also host an optional [Speed Tonpuu side event](#side-event-speed-tonpuu-m
 | 7:00 PM | Free play until 11:59 PM |
 
 
-## Amenities and Food
-
-TBA
-
-## Tournament Staff
-
-The list of judges and subs will be updated if we expand the registration cap.
-
-- **Tournament Host**: Peter G.
-- **Head Judge**: Brian B.
-- **Judges**: Oliver K.
-- **Subs**: Zach S., Spencer M., Barbara C.
-- **ARA Observer**: TBA
-
 ## Rules
 
 The [WRC 2025 Ruleset] applies with the following modifications:
@@ -97,6 +85,23 @@ The [WRC 2025 Ruleset] applies with the following modifications:
   - exactly 3 players below 30k: 40/0/-10/-30
   - other scenarios: 30/10/-10/-30
   - note: split uma still applies on ties.
+
+
+## Tournament Staff
+
+The list of judges and subs will be updated if we expand the registration cap.
+
+- **Tournament Host**: Peter G.
+- **Head Judge**: Brian B.
+- **Judges**: Oliver K.
+- **Subs**: Zach S., Spencer M., Barbara C.
+- **ARA Observer**: TBA
+
+
+## Amenities and Food
+
+TBA
+
 
 ## Prize Structure
 
@@ -132,12 +137,14 @@ Sample prizes (final prize pool TBA):
 
 Players will receive stickers for certain achievements! Details TBA.
 
+
 ## Registration List
 
 👉 **Registration opens soon** 👈
 {: style="font-size: 130%; text-align: center;"}
 
 We'll confirm your registration upon receiving the $65 entry fee. Venmo: [@Peter-Gao](https://venmo.com/Peter-Gao) (confirmation code: 2322). Please reach out for other payment methods.
+
 
 ## Side Event: Speed Tonpuu Mini-Tourney
 
@@ -161,6 +168,7 @@ We'll confirm your registration upon receiving the $65 entry fee. Venmo: [@Peter
 ### Side Event Registration List
 
 TBA
+
 
 ## Refund Policy
 
