@@ -93,9 +93,10 @@ The [WRC 2025 Ruleset] applies with the following modifications:
 - **Kansai Chiitoi**: duplicate pairs are allowed in Chiitoi.
 - **Big honba**: 1,500 bonus points per honba instead of 300.
 - **[Floating uma](https://riichi.wiki/Oka_and_uma#Floating_uma)**:
-  - 0/2/4 players below 30k: 30/10/-10/-30
-  - 1 player below 30k: 30/10/0/-40
-  - 3 players below 30k: 40/0/-10/-30
+  - exactly 1 player below 30k: 30/10/0/-40
+  - exactly 3 players below 30k: 40/0/-10/-30
+  - other scenarios: 30/10/-10/-30
+  - note: split uma still applies on ties.
 
 ## Prize Structure
 
