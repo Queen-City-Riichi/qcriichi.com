@@ -23,6 +23,7 @@ We'll also host an optional [Speed Tonpuu side event](#side-event-speed-tonpuu-m
     - Everyone else plays 2 more hanchan for 5th place onward.
   - 75 minutes + 0 hands per hanchan ([WRC 2025 Ruleset] 10.1).
   - player seats are determined by direct wind draw ([WRC 2025 Ruleset] 6.2.2)
+  - see full [ruleset here](#rules)
 - **Date**: May 29-30, 2027 (Memorial Day weekend). See the [schedule](#schedule).
 - **Location**: TBA.
 - **Capacity**: 64 players. Expandable to 96 players. See [current registration list](#registration-list).
