@@ -76,9 +76,11 @@ We'll also host an optional [Speed Tonpuu side event](#side-event-speed-tonpuu-m
 The [WRC 2025 Ruleset] applies with the following modifications:
 
 - **WRC Mod 2.1**: 1 red five in each suit.
-- **WRC Mod 3.2**: Nagashi Mangan is enabled.
+- **WRC Mod 3.2**: Nagashi Mangan is enabled, as a special win.
 - **WRC Mod 6.3**: we use "optional lower penalties" as defined in the WRC ruleset.
 - **No atamahane**: double-ron and triple-ron are allowed.
+  - honba bonus and riichi bets go to the next winner in turn order.
+  - if the dealer is among the winners, dealership repeats.
 - **Kansai Chiitoi**: duplicate pairs are allowed in Chiitoi.
 - **Big honba**: 1,500 bonus points per honba instead of 300.
 - **[Floating uma](https://riichi.wiki/Oka_and_uma#Floating_uma)**:
