@@ -87,7 +87,7 @@ The [WRC 2025 Ruleset] applies with the following modifications:
   - exactly 1 player below 30k: 30/10/0/-40
   - exactly 3 players below 30k: 40/0/-10/-30
   - other scenarios: 30/10/-10/-30
-  - note: split uma still applies on ties.
+  - note: split uma still applies to ties.[^split-uma]
 
 
 ## Tournament Staff
@@ -176,6 +176,9 @@ TBA
 ## Refund Policy
 
 Refunds are available only for emergency withdrawals, evaluated case by case. Please reach out with questions.
+
+
+[^split-uma]: For a three-way tie with exactly 1 or 3 players below 30k, the split uma is rounded to two decimal places to avoid repeating decimals in the results. Specifically, 13.33/13.33/13.33/-40 when 1 player is below 30k, or 40/-13.33/-13.33/-13.33 when 3 players are below 30k.
 
 
 [WRC 2025 Ruleset]: https://www.worldriichi.org/wrc-rules
