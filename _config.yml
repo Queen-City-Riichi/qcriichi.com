@@ -18,10 +18,15 @@ plugins:
   - jekyll-seo-tag
   - jekyll-target-blank
 
-# Keep archived tournament URLs at the site root.
+# Keep tournament and ruleset URLs at the site root.
 defaults:
   - scope:
       path: "tournaments"
+      type: "pages"
+    values:
+      permalink: /:basename/
+  - scope:
+      path: "rulesets"
       type: "pages"
     values:
       permalink: /:basename/

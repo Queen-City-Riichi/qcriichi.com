@@ -23,6 +23,7 @@ Developers should be most interested in the following:
 - `/_layouts/`: the [Jekyll layouts](https://jekyllrb.com/docs/step-by-step/04-layouts/).
 - `/_sass/components/`: the style sheets for various components.
 - `/assets/css/style.scss`: the style sheet entry point that defines some thematic variables and imports the above `components` style sheets.
+- `/rulesets/` and `/tournaments/`: ruleset and tournament pages, published at root URLs based on their filenames.
 
 ## Notes
 
