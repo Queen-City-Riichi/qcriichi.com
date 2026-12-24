@@ -31,7 +31,7 @@ The [WRC 2025 Ruleset] applies with the following [modifications](https://static
 
 The following 2 yaku are chosen by the 2026 leaderboard winners.
 
-1. [**Uumensai**](https://riichi.wiki/Local_yaku#Uumensai): 1 han. (nominated by Brian B.)
+1. [**Uumensai**](https://riichi.wiki/Local_yaku#Uumensai): 2 han. (nominated by Brian B.)
 1. **Mantanhon**, or "**House of Red**": 1 han. (nominated by Peter G.)
     - Mantanhon: hand consists exclusively of tiles that include red coloring.
         - A counterpart to [Tanfonhou](https://riichi.wiki/Local_yaku#Tanfonhou), this is based on the Chinese idiom "满堂红".
@@ -100,7 +100,7 @@ These are the notable changes from the 2026 QCR Leaderboard Ruleset:
 - Minor rules updated to match WRC 2025, including:
   - Double wind pair: 4 -> 2 fu
   - Can now riichi with <4 tiles remaining
-  - Cannot chankan concealed kan for kokushi
+  - Can no longer chankan concealed kan for kokushi
   - Nagashi Mangan is now a special win, not a special payment
   - Kazoe Yakuman is now called Yonbaiman
 
