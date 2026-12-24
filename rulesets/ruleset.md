@@ -95,14 +95,15 @@ These are the notable changes from the 2026 QCR Leaderboard Ruleset:
 - [Uma](#uma) is changed to match WRC 2025 (24/8 -> 30/10).
 - Kan dora is now always revealed immediately.
 - [Shiiaruraotai](https://riichi.wiki/Local_yaku#Shiiaru_raotai) is no longer available as a seasonal yaku.
-- Open Riichi is converted to an evergreen yaku, and is no longer worth yakuman in any scenario.
+- Open Riichi is no longer worth yakuman in any scenario.
+    - Open Riichi is now part of the standard rules; it was previously a seasonal yaku. 
 - Added 2 [seasonal yaku](#seasonal-2027-yaku): Uumensai and Mantanhon. 
 - Minor rules updated to match WRC 2025, including:
-  - Double wind pair: 4 -> 2 fu
-  - Can now riichi with <4 tiles remaining
-  - Can no longer chankan concealed kan for kokushi
-  - Nagashi Mangan is now a special win, not a special payment
-  - Kazoe Yakuman is now called Yonbaiman
+    - Double wind pair: 4 -> 2 fu
+    - Can now riichi with <4 tiles remaining
+    - Can no longer chankan concealed kan for kokushi
+    - Nagashi Mangan is now a special win, not a special payment
+    - Kazoe Yakuman is now called Yonbaiman
 
 
 ## Comparison with the Mahjong Soul Ranked Ruleset
