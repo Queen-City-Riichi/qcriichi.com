@@ -1,7 +1,7 @@
 ---
 title: Ruleset
 layout: page
-description: Our core ruleset is based on the [Mahjong Soul ranked ruleset](https://riichi.wiki/Majsoul#Rules), with modifications for fairness and in-person gameplay. See the final section for a comparison with the [WRC 2025 Ruleset].
+description: This is the **legacy** ruleset used for the 2026 leaderboard. This ruleset is based on the [Mahjong Soul ranked ruleset](https://riichi.wiki/Majsoul#Rules), with modifications for fairness and in-person gameplay. See the final section for a comparison with the [WRC 2025 Ruleset].
 ---
 
 # {{ page.title }}

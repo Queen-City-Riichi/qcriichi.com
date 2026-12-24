@@ -1,5 +1,7 @@
 source "https://rubygems.org"
 
+gem "bigdecimal"
+gem "sass-embedded", "~> 1.78.0"
 gem "webrick", "~> 1.7"
 gem "jekyll", "~> 4.2"
 
