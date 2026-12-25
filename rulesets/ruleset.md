@@ -25,7 +25,7 @@ The [WRC 2025 Ruleset] applies with the following [modifications](https://static
 - **No atamahane**: double-ron and triple-ron are allowed.
 - **Kansai Chiitoi**: duplicate pairs are allowed in Chiitoi.
 - [**Renhou**](https://riichi.wiki/Renhou) is a 7-han yaku.
-- suttan/daisuushi/kukoshi 13/chuuren 9 are double yakuman.
+- **Suuankou Tanki**/**Daisuushii**/**Kukoshi 13-sided**/**Chuuren 9-sided** are double yakuman.
 
 ### Seasonal 2027 Yaku
 
@@ -86,7 +86,7 @@ In the event of double-/triple-ron:
 - As a courtesy, a player should announce their wait upon declaring Open Riichi. There is no direct penalty for making an incorrect announcement.
 - It is possible to declare "Open Double Riichi" if one is eligible to declare both Open Riichi and Double Riichi. "Open Double Riichi" is worth 3 han.
 
-Other rules are as defined in WRC Mod 3.1 (i.e., no penalty even if forced to deal in outside riichi).
+Other rules are as defined in WRC Mod 3.1 (e.g.,, no penalty even if forced to deal in outside riichi).
 
 
 ## Comparison with the 2026 QCR Leaderboard Ruleset
@@ -103,7 +103,6 @@ These are the notable changes from the 2026 QCR Leaderboard Ruleset:
     - Can now riichi with <4 tiles remaining
     - Can no longer chankan concealed kan for kokushi
     - Nagashi Mangan is now a special win, not a special payment
-    - Kazoe Yakuman is now called Yonbaiman
 
 
 ## Comparison with the Mahjong Soul Ranked Ruleset
