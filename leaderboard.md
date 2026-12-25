@@ -13,8 +13,8 @@ description: You can find the current and previous seasonal leaderboards here.
 {% include leaderboard-embed.html %}
 
 For detailed games, please see the full spreadsheets here:
-1. [Club Leaderboard 2026]({{ site.data.links.ClubLeaderboard }})
-1. [Friendly Leaderboard 2026]({{ site.data.links.FriendlyLeaderboard }})
+1. [Club Leaderboard 2027]({{ site.data.links.ClubLeaderboard }})
+1. [Friendly Leaderboard 2027]({{ site.data.links.FriendlyLeaderboard }})
 
 ## Leaderboard Rules
 
@@ -24,10 +24,12 @@ For a game to count toward the **club leaderboard**, the following conditions mu
 1. all players agree **before the game starts** that the game will count toward the leaderboard;
 1. all players must understand the *furiten* rule (i.e., players are sufficiently skilled).
 
-The current leaderboard season ends on 12/12/2026.
+The current leaderboard season ends on 12/19/2027.
 
-## Previous Leaderboards
+## Historical Leaderboards
 
+1. [Club Leaderboard 2026](https://docs.google.com/spreadsheets/d/1dMdvIMltCKyr3H5uVEt2QMM5SPX3kLNALdis1cJ6BTw/edit?usp=sharing)
+1. [Friendly Leaderboard 2026](https://docs.google.com/spreadsheets/d/1H6zCG9tpvvTg-dfHUmJIScT9MP6-YzkAra8onLYg7AI/edit?usp=sharing)
 1. [Club Leaderboard 2025](https://docs.google.com/spreadsheets/d/1eXyLBo6lHmn1QvMbkPHxHivdCZNWYYjAmn8MWElAkt0/)
 1. [Friendly Leaderboard 2025](https://docs.google.com/spreadsheets/d/1huoynSVQwY03b3Tr3-tU57a-GDLZ7KrClb7O31W3jjA/) (no games recorded)
 1. [Club Leaderboard 2025 Pre-Season](https://docs.google.com/spreadsheets/d/1xCSF-82TBTO7AA0LHA40IfUadIvO4Fa7s1xSs5L6aJg/)
