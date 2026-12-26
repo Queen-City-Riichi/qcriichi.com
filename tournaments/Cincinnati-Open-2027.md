@@ -92,11 +92,11 @@ The [WRC 2025 Ruleset] applies with the following modifications:
 
 ## Tournament Staff
 
-The list of judges and subs will be updated if we expand the registration cap.
+The list of Referees and subs will be updated if we expand the registration cap.
 
-- **Tournament Host**: Peter G.
-- **Head Judge**: Brian B.
-- **Judges**: Oliver K.
+- **Tournament Organizer**: Peter G.
+- **Head Referee**: Brian B.
+- **Referees**: Oliver K.
 - **Subs**: Zach S., Spencer M., Barbara C.
 - **ARA Observer**: TBA
 
